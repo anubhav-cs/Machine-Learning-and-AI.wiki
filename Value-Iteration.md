@@ -15,17 +15,17 @@ The pseudo-code of the value iteration process is given below.
 <B>Pseudocode</B>
 
 	function getValueIterationMove<rewardMatrix, start, walls<width, height>, gamma>
-		gamma = 0.9
-		V_i = Initialize as matrix<width, height> of 0s
+	    gamma = 0.9
+	    V_i = Initialize as matrix<width, height> of 0s
 
-		for range(1, 101)
-			for all points in walls:
-				if point_p not a wall:
-					for point_n in neighbor of point_p:
-						V_f = max(rewardMatrix[point_p]+gamma*V_i[point_n] // P(S'/S,a) = 1
-			V_i = V_f
+	    for range(1, 101)
+		for all points in walls:
+		    if point_p not a wall:
+			for point_n in neighbor of point_p:
+			    V_f = max(rewardMatrix[point_p]+gamma*V_i[point_n] // P(S'/S,a) = 1
+		V_i = V_f
 
-		return action with max(V_f)<neighbors of start>
+	    return action with max(V_f)<neighbors of start>
 
 
 <B>Design and implementation:</B>
