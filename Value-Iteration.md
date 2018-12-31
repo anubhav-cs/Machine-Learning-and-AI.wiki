@@ -1,3 +1,5 @@
+# Pacman AI
+
 <h3>Value Iteration</h3>
 
 <B>Introduction</B>
