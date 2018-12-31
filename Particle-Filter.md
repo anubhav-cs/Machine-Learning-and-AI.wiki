@@ -1,3 +1,5 @@
+# Pacman AI
+
 <h3>Approximating the position of the enemy agent using the particle filter</h3>
 
 Particle Filter is one of the important concepts being used in the program. It predicts the approximate position of an enemy agent which is currently not in sight, along with a probability score of that point. The results are being used by the offensive agent to avoid enemies not in sight and by the defensive agent to predict approaching enemies.
