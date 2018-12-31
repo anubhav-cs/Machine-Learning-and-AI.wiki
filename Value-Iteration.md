@@ -1,5 +1,5 @@
 <h3>Value Iteration</h3>
----
+
 <B>Introduction</B>
 
 The main routing algorithm for both offensive and defensive agents is Value Iteration. Also, the offensive and defensive agents were dynamically chosen,  based on their closeness to the nearest food.
