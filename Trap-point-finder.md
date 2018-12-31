@@ -1,3 +1,4 @@
+# Pacman AI
 
 <h3>Trap-point finder</h3>
 
