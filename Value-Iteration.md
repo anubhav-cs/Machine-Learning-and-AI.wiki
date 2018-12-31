@@ -30,7 +30,7 @@ The pseudo-code of the value iteration process is given below.
 
 <B>Design and implementation:</B>
 
-The value iteration process was mainly depending on 2D-reward matrix and walls input to process and retrieve optimal path in the next N steps. The parameters used to set up the rewards were the location of the food, enemy agents, capsules, betweenness between enemy agents and food being defended, trap-points, and approximate enemy positions. The maze distance between food and enemy coordinates, the probability score of approximate enemy positions and betweenness scores were used as weights when setting up the rewards matrix.
+The value iteration process was mainly dependent on the 2D-reward matrix and walls input to process and retrieve optimal path in the next N steps. The parameters used to set up the rewards were the location of the food, enemy agents, capsules, betweenness between enemy agents and food being defended, trap-points, and approximate enemy positions. The maze distance between food and enemy coordinates, the probability score of approximate enemy positions and betweenness scores were used as weights when setting up the rewards matrix.
 
 The reward matrix was updated at each step and value iteration was re-run. Hence, the agent would dynamically change the next action and would not depend on previous decisions of value iteration.
 
